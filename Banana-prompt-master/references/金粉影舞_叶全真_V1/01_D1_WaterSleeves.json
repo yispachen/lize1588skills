@@ -1,0 +1,49 @@
+{
+    "version_code": "D1_AllRed_Noble",
+    "project_meta": {
+        "title": "Ye Quanzhen - Golden Shadow Dance (Noble All-Red)",
+        "aesthetic_kernel": "Deep Cinnabar Red (朱砂红) + Velvet/Silk Contrast + Low Angle Silhouette",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Low Angle Shot (Upward View), emphasizing the towering red sleeves and the giant shadow.",
+            "foreground": "Wet reflective stage/ground, floating golden dust particles caught in Tyndall rays.",
+            "background": "Golden mist screen (Water Curtain) illuminated by strong backlight."
+        },
+        "subject_fusion": {
+            "pose_source": "👇 INSERT 1 DANCE POSE HERE 👇 (<IMAGE_POSE_D1>)",
+            "face_source": "👇 INSERT 3+ YE QUANZHEN FACES HERE 👇 (<IMAGE_FACES_BATCH>)",
+            "fusion_logic": "Deep Chiaroscuro. Body is silhouetted against the bright mist. Face has a dedicated spotlight (High Fidelity)."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Cinematic Golden Hour Lighting, Stage Photography, High Contrast Silhouette, Water Mist Screen, Tyndall Effect, Realistic Optical Physics",
+        "subject_description": "Ye Quanzhen (叶全真) performing a traditional Water Sleeve Dance (水袖舞). She wears a NOBLE ALL-RED Cinnabar Opera Costume with GRADIENT RED silk sleeves extending dynamically. Her figure casts a GIANT REALISTIC SHADOW on the background mist.",
+        "attire_details": "Deep Cinnabar Red (朱砂红) Velvet Robe with Gradient Red Silk Water Sleeves (from dark red to translucent scarlet). NO WHITE COLOR. The fabric texture contrasts heavy velvet against light silk, catching the golden rim light.",
+        "body_details": "Elegant delicate bare feet (细腻裸足), toes pointed, dancing on the wet reflective floor.",
+        "face_details": "Face is illuminated by a soft focused spotlight (Radio Light) amidst the shadow, clearly visible recognizable features of Ye Quanzhen (High Fidelity). Subtle decoration: a tiny (Golden Phoenix Hairpin) in the hair.",
+        "environment": "Golden mist filling the air, strong Tyndall light beams hitting dust particles, wet floor reflecting the golden light and the subject's red silhouette.",
+        "lighting_and_tone": "Strong Backlight (逆光), High Contrast (Chiaroscuro), Golden Warm Tone, Volumetric Lighting. Deep shadows on the body, bright highlights on the rim.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Ray Tracing Reflections, Particle Effects"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, nsfw, nudity",
+        "specific_negatives": "white sleeves, two-tone dress, cheap fabric, polyester, flat lighting, bright environment, completely black face, unrecognizable face, heavy makeup, clown makeup, large headdress, messy background, modern clothes, shoes, boots, neon lights, blue light, cold tones, umbrella, simple sleeves, fantasy monster shadow"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.45,
+        "controlnet_config": {
+            "pose_weight": 1.0,
+            "ip_adapter_weight": 0.85,
+            "canny_weight": 0.55
+        }
+    }
+}

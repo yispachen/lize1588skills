@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c910396-7d25-4b5c-8bd2-5d71bf4148b6",
+  "path": "volcengine-asr",
+  "path_key": "volcengine-asr",
+  "enabled": true,
+  "tags": [
+    "ASR转译",
+    "音视频转录"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

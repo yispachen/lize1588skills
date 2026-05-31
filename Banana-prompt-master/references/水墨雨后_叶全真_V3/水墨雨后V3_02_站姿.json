@@ -1,0 +1,47 @@
+{
+    "version_code": "V3_02_Stand",
+    "project_meta": {
+        "title": "Ye Quanzhen - Ink Post-Rain (Library Pose 02)",
+        "aesthetic_kernel": "Ink Wash Realism (水墨写实) + Liquid Texture (Dry-Wet Separation)",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Full body shot, slightly low angle to emphasize height",
+            "foreground": "A weathered ancient stone slab (replacing the pink bench) set in a calm water mirror.",
+            "background": "Deep grey gradient mist, minimalist ink wash style, suggesting clearing storm."
+        },
+        "subject_fusion": {
+            "pose_source": "<IMAGE_POSE_2> (Standing on bench, one arm high)",
+            "face_source": "<IMAGE_2_FACE> (Ye Quanzhen - Cold Heroic)",
+            "fusion_logic": "Force 'Oil-Paper Umbrella' into the raised hand. The pose transforms into a martial arts stance."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Ink Wash Painting Style (水墨画风格), High Fashion Photography, High Contrast Black & White with subtle Cyan",
+        "subject_description": "Ye Quanzhen (叶全真) standing on a weathered stone slab, performing a dynamic high arm extension, holding a vintage oil-paper umbrella high overhead. Her body is twisted gracefully.",
+        "attire_details": "High fashion liquid satin Hanfu (white), flowing like ink in the wind (dynamic and elegant), glossy fabric texture reflecting the environment but completely opaque and dry. (Replaced 'wet/clinging' with 'liquid satin/flowing' for absolute safety)",
+        "environment": "Post-rain atmosphere (雨后), calm water puddles reflecting the subject like a mirror, quiet and serene, soft scattered light.",
+        "lighting_and_tone": "Soft global illumination, Rim light on the umbrella edge, Desaturated cool tones (Cold Grey/Blue), Sharp focus on the subject.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Sharp Focus, Ray Tracing Reflections"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, nsfw, nudity, translucent, see-through",
+        "specific_negatives": "falling rain, heavy rain, storm, fan, hand fan, pink bench, wooden bench, modern chair, plastic, modern clothing, shoes, boots, socks, bright sun, warm colors, sunset, cartoon, 3d render, anime, sketch, smiling, laughing, wet clothes, clinging clothes"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.35,
+        "controlnet_config": {
+            "pose_weight": 1.0,
+            "ip_adapter_weight": 0.7,
+            "canny_weight": 0.5
+        }
+    }
+}

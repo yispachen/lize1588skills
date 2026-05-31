@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "0ce18c78-b2ec-4398-99ea-5ca8900b7ce7",
+  "path": "planning-with-files",
+  "path_key": "planning-with-files",
+  "enabled": true,
+  "tags": [
+    "Harness",
+    "agent规划"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "othmanadi/planning-with-files/planning-with-files",
+    "subpath": "skills\\planning-with-files",
+    "branch": null
+  }
+}

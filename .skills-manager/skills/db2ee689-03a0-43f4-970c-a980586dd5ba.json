@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "db2ee689-03a0-43f4-970c-a980586dd5ba",
+  "path": "Banana-prompt-master",
+  "path_key": "banana-prompt-master",
+  "enabled": true,
+  "tags": [
+    "图形生成"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

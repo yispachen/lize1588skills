@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "cdbce839-3059-4bd8-999f-1626caa8a0ad",
+  "path": "huashu-nuwa",
+  "path_key": "huashu-nuwa",
+  "enabled": true,
+  "tags": [
+    "agent规划"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "alchaincyf/nuwa-skill/huashu-nuwa",
+    "subpath": null,
+    "branch": null
+  }
+}

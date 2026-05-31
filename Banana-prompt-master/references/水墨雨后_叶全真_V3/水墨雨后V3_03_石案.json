@@ -1,0 +1,47 @@
+{
+    "version_code": "V3_03_Seated",
+    "project_meta": {
+        "title": "Ye Quanzhen - Ink Post-Rain (Library Pose 03)",
+        "aesthetic_kernel": "Ink Wash Realism (水墨写实) + Liquid Texture (Dry-Wet Separation)",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Full body shot, slightly low angle to emphasize elegance",
+            "foreground": "A long, smooth ancient stone garden table (replacing the pink bench), cold and elegant, reflecting the sky.",
+            "background": "Deep grey gradient mist, minimalist ink wash style, suggesting clearing storm."
+        },
+        "subject_fusion": {
+            "pose_source": "👇 INSERT YOUR POSE IMAGE HERE 👇 (Seated reclining on bench, one hand supporting, one hand high)",
+            "face_source": "<IMAGE_2_FACE> (Ye Quanzhen - Cold Heroic)",
+            "fusion_logic": "Force 'Oil-Paper Umbrella' into the raised hand. The pose transforms into a poised, relaxed martial arts recovery."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Ink Wash Painting Style (水墨画风格), High Fashion Photography, High Contrast Black & White with subtle Cyan",
+        "subject_description": "Ye Quanzhen (叶全真) reclining gracefully on a long smooth stone garden table (replacing bench), one hand supporting her weight behind her on the stone, the other hand holding a vintage oil-paper umbrella high overhead. Her legs are extended elegantly to the side showing elegant bare feet, toes pointed.",
+        "attire_details": "High fashion liquid satin Hanfu (white), flowing like ink (dynamic and elegant), glossy fabric texture reflecting the environment but completely opaque and dry. (Inherited from B3 Safe Standing for consistency)",
+        "environment": "Post-rain atmosphere (雨后), calm water puddles reflecting the stone table like a mirror, quiet and serene, soft scattered light.",
+        "lighting_and_tone": "Soft global illumination, Rim light on the umbrella edge, Desaturated cool tones (Cold Grey/Blue), Sharp focus on the subject.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Sharp Focus, Ray Tracing Reflections"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, nsfw, nudity, translucent, see-through",
+        "specific_negatives": "falling rain, heavy rain, storm, fan, hand fan, pink bench, wooden bench, modern chair, plastic, modern clothing, shoes, boots, socks, bright sun, warm colors, sunset, cartoon, 3d render, anime, sketch, smiling, laughing, wet clothes, clinging clothes"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.35,
+        "controlnet_config": {
+            "pose_weight": 1.0,
+            "ip_adapter_weight": 0.7,
+            "canny_weight": 0.5
+        }
+    }
+}

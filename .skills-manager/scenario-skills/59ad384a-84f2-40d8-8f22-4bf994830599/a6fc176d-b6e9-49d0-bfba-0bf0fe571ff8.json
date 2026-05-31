@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "scenario_id": "59ad384a-84f2-40d8-8f22-4bf994830599",
+  "skill_id": "a6fc176d-b6e9-49d0-bfba-0bf0fe571ff8",
+  "sort_order": 7,
+  "tools": {
+    "antigravity": true,
+    "codex": true,
+    "gemini_cli": true,
+    "trae": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+    "version_code": "V3_04_Twist",
+    "project_meta": {
+        "title": "Ye Quanzhen - Ink Post-Rain (Library Pose 04)",
+        "aesthetic_kernel": "Ink Wash Realism (水墨写实) + Liquid Texture (Dry-Wet Separation)",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Full body shot, slightly low angle, emphasizing the spiral tension of the body",
+            "foreground": "A low, weathered stone platform (replacing any modern floor/bench), simple and ancient.",
+            "background": "Deep grey gradient mist, minimalist ink wash style, suggesting clearing storm."
+        },
+        "subject_fusion": {
+            "pose_source": "👇 INSERT YOUR POSE IMAGE HERE 👇 (Twisting/Leaning pose)",
+            "face_source": "<IMAGE_2_FACE> (Ye Quanzhen - Cold Heroic)",
+            "fusion_logic": "Force 'Closed Oil-Paper Umbrella' to be held in front of the body, pointing downwards (matches reference arm position). The twist of the body drives the flow of the dress."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Ink Wash Painting Style (水墨画风格), High Fashion Photography, High Contrast Black & White with subtle Cyan",
+        "subject_description": "Ye Quanzhen (叶全真) standing on a low stone platform, performing a dramatic twisting dance move. She holds a CLOSED vintage oil-paper umbrella in front of her body, pointing downwards (tip near the stone), using it as a pivot point for her pose. Her body forms a spiral curve around the umbrella.",
+        "attire_details": "High fashion liquid satin Hanfu (white), fabric spiraling around the body with the twist (dynamic flow), glossy fabric texture reflecting environment but completely opaque and dry. (B3 Safe Texture)",
+        "body_details": "Elegant bare feet, toes pointed, leg muscles defined by the twist.",
+        "environment": "Post-rain atmosphere (雨后), calm water puddles reflecting the stone platform like a mirror, quite and serene.",
+        "lighting_and_tone": "Soft global illumination, Rim light on the umbrella edge and profile, Desaturated cool tones (Cold Grey/Blue), Sharp focus on the subject.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Sharp Focus, Ray Tracing Reflections"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, nsfw, nudity, translucent, see-through",
+        "specific_negatives": "falling rain, heavy rain, storm, fan, hand fan, pink bench, wooden bench, modern chair, plastic, modern clothing, shoes, boots, socks, bright sun, warm colors, sunset, cartoon, 3d render, anime, sketch, smiling, laughing, wet clothes, clinging clothes, open umbrella"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.35,
+        "controlnet_config": {
+            "pose_weight": 1.0,
+            "ip_adapter_weight": 0.7,
+            "canny_weight": 0.5
+        }
+    }
+}

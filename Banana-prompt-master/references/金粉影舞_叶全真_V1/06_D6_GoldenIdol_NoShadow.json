@@ -1,0 +1,49 @@
+{
+    "version_code": "D6_NoShadow_V8",
+    "project_meta": {
+        "title": "Ye Quanzhen - Golden Shadow Dance (Pose D6: Golden Idol - No Shadow)",
+        "aesthetic_kernel": "Deep Cinnabar Red + Heavy Rain Curtain + Extended Legs Pose + Infinite Golden Mist (No Shadow)",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Frontal View (正视图). Camera at LOW ANGLE. Subject occupies 60% of frame.",
+            "foreground": "Golden mist, light rain shimmering. Clean reflections on wet floor.",
+            "subject_plane": "Ye Quanzhen sitting on the floor with legs extended forward. One hand supports weight behind. NOBLE POSTURE. POSE MUST NOT CHANGE.",
+            "background": "Infinite Golden Mist. Soft Light. NO HARSH SHADOWS."
+        },
+        "subject_fusion": {
+            "pose_source": "⛔ NO POSE REFERENCE. PURE PROMPT GENERATION.",
+            "face_source": "👇 INSERT FACE REFERENCES (Img 1 + Img 2) HERE 👇 (<IMAGE_FACE_STD>)",
+            "fusion_logic": "[INPUT_ORDER: Face=Img1+Img2 ONLY]. Focus on the specific GOLD DECORATIONS and the extended leg geometry. Ensure no dark shadows distract from the subject."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Cinematic Golden Hour Lighting, Light Rain, Water Mist, Wet Lens, Frontal Portrait, Low Angle Perspective, Soft Atmosphere",
+        "subject_description": "Frontal shot of Ye Quanzhen (叶全真) sitting on the wet reflective floor, facing the camera DIRECTLY. Her legs are extended forward towards the camera (Long Legs Perspective), feet bare and pointed. She is leaning back slightly, supporting her weight with one hand on the floor, the other hand resting gracefully on her knee. She looks down at the viewer with a calm, mystic expression (No Smile). She wears a Deep Cinnabar Red Velvet Robe.",
+        "attire_details": "Deep Cinnabar Red (朱砂红) Velvet Robe, damp. Gold accessories pop against the red and black. ((Golden Phoenix Hairpin)), ((Gold Leaf Eye Decoration)).",
+        "face_details": "Face is the focus. High Fidelity features (Img1+Img2). Expression: Cool, Divine, No Smile. Gold Leaf Makeup at eyes.",
+        "environment": "Golden rain falls gently. The floor is a mirror. The background is pure golden mist.",
+        "lighting_and_tone": "Butterfly Lighting (Frontal) + Soft Rim Light. Golden Tone. No harsh shadows.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Ray Tracing Reflections, Symmetry, Foreshortening"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, nsfw, nudity",
+        "specific_negatives": "standing shadow, cast shadow, wall shadow, dark shadow, scary shadow, shadow projection, standing person, walking, running, smiling, laughing, side view, profile, hugging knees, curled up, small subject, far away, missing hairpin, missing makeup, plain face, messy hair, dirty face, shoes, socks"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.50,
+        "controlnet_config": {
+            "pose_weight": 0.0,
+            "ip_adapter_weight": 0.90,
+            "canny_weight": 0.0
+        }
+    }
+}

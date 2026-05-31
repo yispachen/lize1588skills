@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "088deb4f-4196-4fa6-9e2e-008893da4052",
+  "path": "frontend-slides",
+  "path_key": "frontend-slides",
+  "enabled": true,
+  "tags": [
+    "PPT生成"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "affaan-m/everything-claude-code/frontend-slides",
+    "subpath": "skills\\frontend-slides",
+    "branch": null
+  }
+}

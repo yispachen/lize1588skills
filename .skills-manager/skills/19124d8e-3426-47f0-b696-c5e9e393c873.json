@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "19124d8e-3426-47f0-b696-c5e9e393c873",
+  "path": "guizang-ppt-skill",
+  "path_key": "guizang-ppt-skill",
+  "enabled": true,
+  "tags": [
+    "PPT生成"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

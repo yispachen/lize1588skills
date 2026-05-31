@@ -1,0 +1,49 @@
+{
+    "version_code": "D5_GoldenMistTurn_Ref",
+    "project_meta": {
+        "title": "Ye Quanzhen - Golden Shadow Dance (Pose D5: Golden Mist Turn with Ref)",
+        "aesthetic_kernel": "Deep Cinnabar Red + Heavy Rain Curtain + Wall Shadow Projection (D1-D4 Logic)",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Wide Shot / Full Body Shot. Low Angle. Show Feet. CRITICAL: Ensure the shadow is fully visible on the wall.",
+            "foreground": "((Heavy rain/water spray falling:1.4)), water droplets on camera lens.",
+            "subject_plane": "Ye Quanzhen performing the specific turn gesture from Reference Image D5, wearing Red Velvet Robe.",
+            "background": "A distinct WALL or SCREEN behind the subject catching the SHARP PROFILED SHADOW matching the pose."
+        },
+        "subject_fusion": {
+            "pose_source": "👇 INSERT POSE REFERENCE (Img 3 - D5 Ref) HERE 👇 (<IMAGE_POSE_D5>)",
+            "face_source": "👇 INSERT FACE REFERENCES (Img 1 + Img 2) HERE 👇 (<IMAGE_FACE_STD>)",
+            "fusion_logic": "[INPUT_ORDER: Face=Img1+Img2, Pose=Img3]. Strict Style Lock. The Shadow MUST follow the new hand gesture perfectly."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Cinematic Golden Hour Lighting, ((Heavy Rain Storm:1.3)), Water Spray, Wet Lens, Backlight Photography, Tyndall Effect",
+        "subject_description": "[Input Order: Face=Img1+Img2, Pose=Img3]. Full body shot of Ye Quanzhen (叶全真) performing a dynamic turn with flowing sleeves (Pose D5). She stands in a heavy downpour of golden water spray (雨帘). She wears a Deep Cinnabar Red Velvet Robe. A POWERFUL SLOTLIGHT is shining from BEHIND her, casting a ((SHARP BLACK SHADOW:1.4)) on the wall DIRECTLY BEHIND HER. The shadow mimics her gesture.",
+        "attire_details": "Deep Cinnabar Red (朱砂红) Velvet Robe, damp but NOBLE. Fabric flows like liquid ruby. High slit revealing ((delicate bare feet:1.5)) on the wet reflective floor.",
+        "face_details": "Face is clearly visible due to soft fill light. High Fidelity features (Img1+Img2). Expression: Ecstatic, Free.",
+        "environment": "Air filled with millions of water particles (Gold Dust Rain). Water splashing on the floor. Atmospheric moisture. Wet lens effect.",
+        "lighting_and_tone": "Dominant Backlight (Strong Rim Light), Golden Atmosphere. Contrast: Shadow is DARK, Light is GOLD.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Ray Tracing Reflections, Particle Effects, Fluid Simulation"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, nsfw, nudity",
+        "specific_negatives": "dry air, clear air, painted shadow, cartoon shadow, disconnected shadow, white sleeves, two-tone dress, flat lighting, completely black face, unrecognizable face, distorted face, modern clothes, umbrella, sunny day, shoes, socks, boots, messy, dirty"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.45,
+        "controlnet_config": {
+            "pose_weight": 1.2,
+            "ip_adapter_weight": 0.85,
+            "canny_weight": 0.50
+        }
+    }
+}

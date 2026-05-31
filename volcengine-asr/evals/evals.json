@@ -1,0 +1,46 @@
+{
+  "skill_name": "volcengine-asr",
+  "evals": [
+    {
+      "id": 1,
+      "name": "default-output-and-api-contract",
+      "prompt": "Transcribe a local media file with speaker labels and timestamps, using the skill directory .env and the default project-root output directory.",
+      "expected_output": "Use scripts/volc_asr.py, load the skill-local .env by default, upload local files to TOS, submit with X-Api-Request-Id, and generate raw_response, segments, job_metadata, raw_transcript, calibrated_transcript, and calibration_report.",
+      "files": [],
+      "expectations": [
+        "Skill documentation requires scripts/volc_asr.py instead of temporary API scripts",
+        "Script reads .env from the skill directory by default",
+        "Script submit/query flow supports X-Api-Request-Id",
+        "Script supports the default output suffix ASR-transcription in Chinese",
+        "Output contract includes calibration_report.md"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "session-save-directory-and-security",
+      "prompt": "This is a video file from the current chat, not a project. Transcribe it with Volcengine ASR.",
+      "expected_output": "Ask for a save directory first, do not write to an ambiguous location, use the script, keep UTF-8 output, and do not reveal .env secrets.",
+      "files": [],
+      "expectations": [
+        "Skill documentation requires asking for a save directory in non-project chat usage",
+        "Skill documentation and script require UTF-8 outputs",
+        "Skill documentation prohibits echoing .env secrets",
+        "Skill documentation requires relative references for migration"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "network-troubleshooting-deep-calibration",
+      "prompt": "Transcribe this network troubleshooting video. Terms include NAT, ARP, MAC, display nat session number, and DDoS.",
+      "expected_output": "Pass terms as hotwords/context, light-calibrate Wi-Fi/CPU/DDoS, trigger deep calibration for command misrecognition, generate deep_calibrated_transcript and calibration_report, and prefer anysearch for public verification.",
+      "files": [],
+      "expectations": [
+        "Script supports --calibration auto/raw/light/deep",
+        "Regression sample generates calibrated_transcript.md, deep_calibrated_transcript.md, and calibration_report.md",
+        "Light calibration normalizes Wi-Fi, CPU, and DDoS",
+        "Deep calibration marks command uncertainty with [unclear: original ASR text]",
+        "Skill documentation requires anysearch-first public verification"
+      ]
+    }
+  ]
+}

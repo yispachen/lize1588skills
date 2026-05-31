@@ -1,0 +1,47 @@
+{
+    "version_code": "V3_01_Floor",
+    "project_meta": {
+        "title": "Ye Quanzhen - Ink Post-Rain (Library Pose 01)",
+        "aesthetic_kernel": "Ink Wash Realism (水墨写实) + Post-Rain Serenity",
+        "target_resolution": "2160x3840 (9:16 4K)",
+        "aspect_ratio_string": "9:16"
+    },
+    "visual_construction": {
+        "composition_layout": {
+            "format": "Vertical Portrait (9:16)",
+            "framing": "Wide floor view to capture the seated pose and reflections",
+            "foreground": "Wet dark stone floor with clear reflections (Mirror Effect)",
+            "background": "Minimalist white/grey gradient, suggesting clearing mist"
+        },
+        "subject_fusion": {
+            "pose_source": "<IMAGE_1_POSE> (Seated on floor, one leg extended/lifted higher, elegant arm gesture)",
+            "face_source": "<IMAGE_2_FACE> (Ye Quanzhen - Cold Heroic)",
+            "fusion_logic": "Replace the reference fan with an Oil-Paper Umbrella. The pose is grounded but the limb extension creates upward momentum."
+        }
+    },
+    "master_prompt_payload": {
+        "style_trigger": "Ink Wash Painting Style (水墨画风格), High Fashion Photography, High Contrast Black & White with subtle Cyan",
+        "subject_description": "Ye Quanzhen (叶全真) sitting on the wet floor, performing a high leg extension (seated arabesque), holding a vintage oil-paper umbrella overhead. Her posture is elegant and flexible.",
+        "attire_details": "Translucent white silk Hanfu, wet fabric clinging to the body (sensual but classy), skirt spreading on the floor like ink spills.",
+        "environment": "Post-rain atmosphere (雨后), no falling rain, calm water puddles reflecting the subject, quiet and serene, soft scattered light (cloudy sky).",
+        "lighting_and_tone": "Soft global illumination, Rim light on the legs and umbrella edge, Desaturated cool tones (Cold Grey/Blue), Sharp focus on the subject.",
+        "quality_tags": "Masterpiece, Best Quality, 4k, 8k, Ultra Detailed, RAW photo, Sharp Focus, Ray Tracing Reflections"
+    },
+    "negative_prompt_payload": {
+        "standard_negatives": "lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry",
+        "specific_negatives": "falling rain, heavy rain, storm, fan, hand fan, modern clothing, shoes, boots, socks, bright sun, warm colors, sunset, cartoon, 3d render, anime, sketch, smiling, laughing"
+    },
+    "technical_parameters": {
+        "steps": 40,
+        "cfg_scale": 7.0,
+        "sampler_name": "DPM++ 2M Karras",
+        "width": 1216,
+        "height": 2160,
+        "denoising_strength": 0.35,
+        "controlnet_config": {
+            "pose_weight": 1.0,
+            "ip_adapter_weight": 0.7,
+            "canny_weight": 0.5
+        }
+    }
+}

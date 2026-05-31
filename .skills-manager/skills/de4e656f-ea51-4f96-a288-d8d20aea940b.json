@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "de4e656f-ea51-4f96-a288-d8d20aea940b",
+  "path": "anysearch",
+  "path_key": "anysearch",
+  "enabled": true,
+  "tags": [
+    "agent规划",
+    "节约Token消耗"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "anysearch-ai/anysearch-skill/anysearch",
+    "subpath": null,
+    "branch": null
+  }
+}
