@@ -1,8 +1,7 @@
 ---
-name: ui-ux-pro-max
-description: 面向网页和移动端的 UI/UX 设计智能技能。包含 50+ 风格、161 个配色、57 组字体搭配、161 类产品、99 条 UX 指南，以及覆盖 React、Next.js、Vue、Svelte、SwiftUI、React Native、Flutter、Tailwind、shadcn/ui 和 HTML/CSS 的 25 类图表。适用于规划、构建、创建、设计、实现、评审、修复、改进、优化、增强、重构和检查 UI/UX 代码；覆盖网站、落地页、仪表盘、后台、电商、SaaS、作品集、博客和移动应用；也覆盖按钮、弹窗、导航栏、侧边栏、卡片、表格、表单、图表，以及玻璃拟态、黏土拟态、极简、野蛮主义、新拟态、Bento 网格、深色模式、响应式、拟物和平面设计等风格。
+name: "ui-ux-pro-max"
+description: "UI/UX 设计技能：用于网页和移动端界面规划、构建、评审、修复和优化，覆盖配色、字体、产品类型和图表方案。"
 ---
-
 # UI/UX Pro Max - Design Intelligence
 
 Comprehensive design guide for web and mobile applications. Contains 50+ styles, 161 color palettes, 57 font pairings, 161 product types with reasoning rules, 99 UX guidelines, and 25 chart types across 10 technology stacks. Searchable database with priority-based recommendations.

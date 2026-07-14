@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c960e52-3c7f-46e2-8d0b-5d8cf7d97e5d",
+  "path": "命理解读师",
+  "path_key": "命理解读师",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/yispachen/minglijiedu",
+    "subpath": null,
+    "branch": null
+  }
+}

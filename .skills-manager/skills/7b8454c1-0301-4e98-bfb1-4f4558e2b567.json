@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b8454c1-0301-4e98-bfb1-4f4558e2b567",
+  "path": "geek-sales-perspective",
+  "path_key": "geek-sales-perspective",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

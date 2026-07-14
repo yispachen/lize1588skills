@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "369329ee-51e0-4df5-b86c-6cb9f181a09a",
+  "path": "rtk-tdd",
+  "path_key": "rtk-tdd",
+  "enabled": true,
+  "tags": [
+    "TDD"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

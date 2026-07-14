@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill_id": "392565cb-f778-4387-941c-67e4081da39f",
+  "path": "sdd-apply",
+  "path_key": "sdd-apply",
+  "enabled": true,
+  "tags": [
+    "SDD",
+    "Spec-Driven Development",
+    "执行器",
+    "非主动调用"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

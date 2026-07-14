@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ffc8d61b-e5ed-4dd3-8efb-46ceff9433ec",
+  "path": "web-clone",
+  "path_key": "web-clone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "skill_id": "a2164c46-bda9-48cc-86e3-13a7afa3479a",
+  "path": "codex-skill-diagnostics",
+  "path_key": "codex-skill-diagnostics",
+  "enabled": true,
+  "tags": [
+    "Codex",
+    "Skills Manager",
+    "中文化",
+    "技能治理"
+  ],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

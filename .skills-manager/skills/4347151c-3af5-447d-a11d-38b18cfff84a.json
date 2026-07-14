@@ -11,7 +11,7 @@
   "source": {
     "type": "skillssh",
     "ref": "andrelandgraf/fullstackrecipes/ralph-loop",
-    "subpath": "skills\\ralph-loop",
+    "subpath": "skills",
     "branch": null
   }
 }
