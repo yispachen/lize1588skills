@@ -1,6 +1,6 @@
 ---
 name: anysearch
-description: "实时搜索技能：用于 web search、URL content extraction、batch_search、垂直领域检索和事实核查；当用户说搜索、查最新、联网、浏览网页、提取 URL、使用 anysearch 时触发。"
+description: Real-time search engine supporting web search, vertical domain search, parallel batch search, and URL content extraction.
 version: 2.1.0
 authors:
   - AnySearch Team

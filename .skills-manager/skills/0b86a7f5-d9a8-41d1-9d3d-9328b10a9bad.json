@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b86a7f5-d9a8-41d1-9d3d-9328b10a9bad",
+  "path": "finesse-ui",
+  "path_key": "finesse-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
